@@ -1,0 +1,8 @@
+version: 3.78.1
+files:
+  - url: Zorifi-Setup-3.78.1.exe
+    sha512: McHxdHDY/dQmLGXOuuWLHv6aDHvcFDHj4mrxmnSuiZtaQr7KNURAhnM7tInYgVczV+IGixqfkymZyQ4oNwQ/ZA==
+    size: 96612774
+path: Zorifi-Setup-3.78.1.exe
+sha512: McHxdHDY/dQmLGXOuuWLHv6aDHvcFDHj4mrxmnSuiZtaQr7KNURAhnM7tInYgVczV+IGixqfkymZyQ4oNwQ/ZA==
+releaseDate: '2026-12-26T14:51:53.000Z'
